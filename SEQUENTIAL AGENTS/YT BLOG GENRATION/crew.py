@@ -15,19 +15,6 @@ crew = Crew(
 
 # Starting the task execution process
 if __name__ == "__main__":
-    result = crew.kickoff(inputs={'topic': 'AI vs ML vs DL vs Data Science'})
+    result = crew.kickoff(inputs={'topic': 'what is gen ai and how it works?'})
     print("## Here is your blog post creation result:")
     print(result)
-ewai import Crew
-from agent import blog_researcher,blog_writer
-from task import research_task ,write_task
-
-
-crew=Crew(
-
-agents=[],
-tasks=[],
-process=Process.sequential,
-verbose=True,
-
-)
