@@ -1,6 +1,6 @@
 from crewai import memory
 from crewai import Agent
-from tools import yt_tool
+from tool import yt_tool
 import os
 from dotenv import load_dotenv
 
@@ -14,7 +14,7 @@ os.environ["GROQ_MODEL_NAME"]="llama-3.3-70b-versatile"
 blog_researcher=Agent(
     role='Blog Researcher from Youtube Videos',
     goal='get the relevant video transcription for the topic {topic} from the provided Yt channel',
-    verboe=True,
+    verbose=True,
     memory=True,
     backstory=(
        "Expert in understanding videos in AI Data Science , MAchine Learning And GEN AI and providing suggestion" 
