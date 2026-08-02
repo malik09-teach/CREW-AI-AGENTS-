@@ -15,7 +15,7 @@ crew = Crew(
 
 # Starting the task execution process
 if __name__ == "__main__":
-    print("🚀 Kicking off the CrewAI YouTube Blog Generation...")
+    print(" Kicking off the CrewAI YouTube Blog Generation...")
     result = crew.kickoff(inputs={'topic': 'what is gen ai and how it works?'})
     print("\n## Here is your blog post creation result:\n")
-    print(result)
+    print(result)
