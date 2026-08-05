@@ -14,6 +14,7 @@ scrape_task = Task(
     ),
     tools=[scrape_tool],
     agent=web_scraper_agent,
+    output_file='raw_scraped_data.txt'
 )
 
 structure_task = Task(
