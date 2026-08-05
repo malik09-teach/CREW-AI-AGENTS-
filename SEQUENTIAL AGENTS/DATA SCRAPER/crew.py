@@ -16,11 +16,12 @@ crew = Crew(
 # Starting the task execution process
 if __name__ == "__main__":
     print(" Kicking off the CrewAI Sequential Data Scraper Agent...")
-    # Sample test inputs: Extracting trending discussions & tech insights from Hacker News
+    
+    # Simply provide the link of the target website you wish to scrape:
     inputs = {
-        'url': 'https://news.ycombinator.com',
-        'extraction_goal': 'Top headline stories, key technology discussions, and high-engagement themes currently on the front page'
+        'url': 'https://news.ycombinator.com'
     }
+    
     result = crew.kickoff(inputs=inputs)
     print("\n## Here is your extracted and structured data report:\n")
     print(result)

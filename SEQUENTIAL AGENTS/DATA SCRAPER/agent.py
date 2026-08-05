@@ -21,7 +21,7 @@ groq_llm = LLM(
 
 web_scraper_agent = Agent(
     role='Senior Web Data Scraper & Extractor',
-    goal='Accurately scrape and extract key information, content, and data points from the provided website URL ({url}) matching the criteria: {extraction_goal}',
+    goal='Accurately scrape and extract all significant content, key information, headlines, and data points from the provided website URL: {url}',
     verbose=True,
     memory=False,  # Set to False to avoid relying on default OpenAI memory embeddings
     backstory=(
@@ -35,7 +35,7 @@ web_scraper_agent = Agent(
 
 data_structuring_agent = Agent(
     role='Lead Data Analyst & Content Structurer',
-    goal='Analyze, clean, verify, and organize raw scraped web data into a comprehensive, professional structured report based on: {extraction_goal}',
+    goal='Analyze, clean, verify, and organize the scraped web content from {url} into a comprehensive, neatly formatted structured report',
     verbose=True,
     memory=False,  # Set to False to avoid relying on default OpenAI memory embeddings
     backstory=(
